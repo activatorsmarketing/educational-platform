@@ -1,0 +1,160 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+background: linear-gradient(135deg, #133975 0%, #1688bc 50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.feedback-container {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+  width: 90%;
+  max-width: 480px;
+  padding: 25px 30px;
+  text-align: center;
+}
+
+.header {
+  margin-bottom: 20px;
+}
+
+.header-icon {
+  font-size: 48px;
+  color: #ff7f11;
+}
+
+.header h1 {
+  font-weight: 600;
+  margin-top: 10px;
+  color: #333;
+}
+
+.header p {
+  color: #666;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+label {
+  display: block;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 6px;
+}
+
+.required {
+  color: #e74c3c;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #6a5acd;
+  outline: none;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 12px;
+  min-height: 16px;
+  margin-top: 4px;
+}
+
+.char-counter {
+  font-size: 12px;
+  color: #999;
+  text-align: right;
+  margin-top: 4px;
+}
+
+.rating-group {
+  text-align: left;
+}
+
+.rating-stars {
+  display: flex;
+  gap: 5px;
+}
+
+.star {
+  font-size: 28px;
+  color: #ccc;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.star.selected, .star:hover, .star.hovered {
+  color: #ffc107;
+}
+
+button[type="submit"] {
+  margin-top: 15px;
+  padding: 12px 24px;
+  background: #ff7f11;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(135deg, #8a79f0, #6a5acd);
+  transform: translateY(-2px);
+}
+
+/* Thank You Message */
+.thank-you {
+  display: none;
+  margin-top: 20px;
+}
+
+.thanks-icon {
+  font-size: 48px;
+  color: #6a5acd;
+}
+
+.thank-you h2 {
+  margin-top: 10px;
+  color: #333;
+}
+
+.thank-you p {
+  margin-top: 5px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media(max-width: 500px) {
+  .feedback-container {
+    padding: 20px 20px;
+  }
+  .star {
+    font-size: 24px;
+  }
+}

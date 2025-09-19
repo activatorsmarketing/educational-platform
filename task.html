@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Task Tracker</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Google Material Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-container">
+    <h1><span class="material-icons">check_circle</span> Dynamic Task Tracker</h1>
+
+    <div class="task-input">
+      <input type="text" id="taskInput" placeholder="Enter your task...">
+      <button id="addTaskBtn"><span class="material-icons">add</span> Add</button>
+    </div>
+
+    <p id="error" class="error"></p>
+
+    <div class="task-controls">
+      <span id="taskCounter">Total Tasks: 0</span>
+      <button id="clearAllBtn" class="clear-btn"><span class="material-icons">delete_sweep</span> Clear All</button>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+  </div>
+
+  <!-- JS File -->
+  <script src="script.js"></script>
+</body>
+</html>

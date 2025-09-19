@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Profile Card - Fast API</title>
+  <link rel="stylesheet" href="style8.css">
+</head>
+<body>
+  <div class="container">
+    <div class="profile-card fade-in" id="profileCard">
+      <div class="profile-img">
+        <div class="spinner" id="loader"></div>
+        <img id="userImage" src="" alt="User Image" hidden>
+      </div>
+      <h2 id="userName">Loading...</h2>
+
+      <div class="info">
+        <p><strong>Email:</strong> <span id="userEmail">Fetching...</span></p>
+        <p><strong>Location:</strong> <span id="userLocation">Fetching...</span></p>
+        <p><strong>Phone:</strong> <span id="userPhone">Fetching...</span></p>
+      </div>
+
+      <button id="newUserBtn">Generate New User</button>
+    </div>
+  </div>
+
+  <script src="script8.js"></script>
+</body>
+</html>

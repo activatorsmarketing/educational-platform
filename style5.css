@@ -1,0 +1,180 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: linear-gradient(to right, #f9f9f9, #eef3f7);
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Blog Container */
+.blog-container {
+  max-width: 800px;
+  margin: auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.blog-container:hover {
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Header */
+.blog-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.blog-header h1 {
+  font-size: 2.5rem;
+  color: #0d3b66;
+  margin-bottom: 8px;
+}
+.meta {
+  font-size: 0.95rem;
+  color: #666;
+}
+
+/* Featured Image */
+.featured-image img {
+  width: 100%;
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+.featured-image img:hover {
+  transform: scale(1.02);
+}
+
+/* Blog Content */
+.blog-content h2 {
+  margin-top: 25px;
+  color: #ff5722;
+}
+.blog-content h3 {
+  margin-top: 15px;
+  color: #009688;
+}
+.blog-content p {
+  margin: 10px 0;
+  font-size: 1.05rem;
+}
+
+/* Pull Quote */
+blockquote {
+  margin: 25px 0;
+  padding: 18px;
+  background: #e3f2fd;
+  border-left: 5px solid #2196f3;
+  font-style: italic;
+  color: #0d47a1;
+  border-radius: 8px;
+}
+
+/* Code Snippets */
+pre {
+  background: #272822;
+  color: #f8f8f2;
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 18px 0;
+  font-size: 0.9rem;
+}
+
+/* Related Articles */
+.related-articles {
+  margin-top: 35px;
+}
+.related-articles h2 {
+  color: #673ab7;
+  margin-bottom: 10px;
+}
+.related-articles ul {
+  margin-left: 20px;
+}
+.related-articles li {
+  margin: 6px 0;
+}
+.related-articles a {
+  text-decoration: none;
+  color: #3f51b5;
+}
+.related-articles a:hover {
+  text-decoration: underline;
+}
+
+/* Social Sharing */
+.social-sharing {
+  margin: 25px 0;
+  text-align: center;
+}
+.social-sharing button {
+  margin: 6px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.facebook { background: #3b5998; }
+.twitter { background: #1da1f2; }
+.linkedin { background: #0077b5; }
+.social-sharing button:hover {
+  opacity: 0.85;
+}
+
+/* Comments */
+.comments {
+  margin-top: 35px;
+}
+.comments h2 {
+  margin-bottom: 12px;
+  color: #e91e63;
+}
+.comments input, .comments textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.comments textarea {
+  min-height: 100px;
+}
+.comments button {
+  background: #e91e63;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.comments button:hover {
+  background: #c2185b;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+  .blog-header h1 {
+    font-size: 2rem;
+  }
+  .blog-content p {
+    font-size: 1rem;
+  }
+}
